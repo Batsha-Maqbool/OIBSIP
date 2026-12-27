@@ -1,0 +1,1200 @@
+
+/* =================================
+   RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   COLOUR PALETTE
+================================= */
+
+:root {
+
+    --green: #36513D;
+
+    --dark-green: #26392D;
+
+    --sage: #DDE6D5;
+
+    --pistachio: #B8C99A;
+
+    --cream: #FCFBF5;
+
+    --lavender: #EDE6F5;
+
+    --yellow: #F3E9C9;
+
+    --text: #26392D;
+
+    --muted: #647266;
+
+    --white: #FFFFFF;
+
+}
+
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 115px;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+
+    background: var(--cream);
+
+    color: var(--text);
+
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section[id],
+footer[id] {
+    scroll-margin-top: 115px;
+}
+
+a:focus-visible {
+    outline: 3px solid #82965D;
+    outline-offset: 5px;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding: 18px 8%;
+
+    background: var(--cream);
+
+    border-bottom: 1px solid #e7e9df;
+
+}
+
+.logo {
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: var(--green);
+
+    white-space: nowrap;
+
+}
+
+.logo span,
+.footer-logo span {
+
+    color: #91A36E;
+
+}
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 32px;
+
+}
+
+.nav-links a {
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    transition: color 0.3s;
+
+}
+
+.nav-links a:hover {
+
+    color: #82965D;
+
+}
+
+.nav-button {
+
+    background: var(--green);
+
+    color: var(--white);
+
+    padding: 10px 22px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    transition: background 0.3s;
+
+}
+
+.nav-button:hover {
+
+    background: #526D48;
+
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+
+    min-height: 570px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 55px;
+
+    padding: 80px 10%;
+
+}
+
+.hero-content {
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+.small-heading,
+.section-label {
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+    color: #718252;
+
+}
+
+.hero h1 {
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: clamp(40px, 5vw, 70px);
+
+    line-height: 1.15;
+
+    margin: 20px 0;
+
+}
+
+.hero h1 span {
+
+    color: #82965D;
+
+}
+
+.hero-content p {
+
+    max-width: 500px;
+
+    font-size: 17px;
+
+    color: var(--muted);
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.primary-button {
+
+    display: inline-block;
+
+    background: var(--green);
+
+    color: var(--white);
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: transform 0.3s,
+                background 0.3s;
+
+}
+
+.primary-button:hover {
+
+    background: #526D48;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =================================
+   HERO VISUAL
+================================= */
+
+.hero-visual {
+
+    flex: 1;
+
+    min-width: 0;
+
+    min-height: 390px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    background: var(--sage);
+
+    border-radius: 48% 48% 25px 25px;
+
+}
+
+.visual-circle {
+
+    width: min(260px, 100%);
+
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+
+    background: var(--cream);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+.visual-icon {
+
+    font-size: 55px;
+
+    color: #91A36E;
+
+}
+
+.visual-circle h2 {
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: clamp(20px, 3vw, 27px);
+
+}
+
+.floating-card {
+
+    background: var(--white);
+
+    padding: 12px 20px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    box-shadow: 0 8px 20px #36513d15;
+
+}
+
+
+/* =================================
+   COURSES SECTION
+================================= */
+
+.courses {
+
+    text-align: center;
+
+    padding: 90px 10%;
+
+    background: var(--white);
+
+}
+
+.courses h2,
+.about h2,
+.cta h2 {
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: clamp(32px, 4vw, 48px);
+
+    line-height: 1.2;
+
+    margin: 12px 0 18px;
+
+}
+
+.section-description {
+
+    color: var(--muted);
+
+    margin-bottom: 40px;
+
+}
+
+.course-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+}
+
+.course-card {
+
+    display: block;
+
+    text-align: left;
+
+    padding: 35px 25px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s,
+                box-shadow 0.3s;
+
+}
+
+.course-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px #26392d18;
+
+}
+
+.data-card {
+
+    background: var(--sage);
+
+}
+
+.ai-card {
+
+    background: var(--lavender);
+
+}
+
+.python-card {
+
+    background: var(--yellow);
+
+}
+
+.course-icon {
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    color: var(--green);
+
+    margin-bottom: 15px;
+
+}
+
+.course-card h3 {
+
+    font-size: 21px;
+
+    margin-bottom: 10px;
+
+}
+
+.course-card p {
+
+    color: var(--muted);
+
+    font-size: 15px;
+
+}
+
+.card-link {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: var(--green);
+
+}
+
+.course-card:hover .card-link {
+
+    text-decoration: underline;
+
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    padding: 90px 10%;
+
+}
+
+.about-content {
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+.about-content p {
+
+    color: var(--muted);
+
+    max-width: 500px;
+
+    margin: 15px 0;
+
+}
+
+.about-content .primary-button {
+
+    margin-top: 15px;
+
+}
+
+.about-decoration {
+
+    flex: 1;
+
+    min-width: 0;
+
+    min-height: 330px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    background: var(--green);
+
+    color: var(--cream);
+
+    padding: 40px;
+
+    border-radius: 28px;
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: clamp(40px, 6vw, 75px);
+
+    line-height: 1.2;
+
+}
+
+.about-decoration span:nth-child(2) {
+
+    color: var(--pistachio);
+
+}
+
+.about-decoration span:nth-child(3) {
+
+    color: var(--yellow);
+
+}
+
+
+/* =================================
+   CALL TO ACTION
+================================= */
+
+.cta {
+
+    text-align: center;
+
+    background: var(--sage);
+
+    padding: 75px 8%;
+
+}
+
+.cta > span {
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: 700;
+
+    color: #718252;
+
+}
+
+.cta p {
+
+    color: var(--muted);
+
+    margin-bottom: 25px;
+
+}
+
+.cta-button {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border: 2px solid var(--green);
+
+    border-radius: 30px;
+
+    color: var(--green);
+
+    font-weight: 700;
+
+    transition: background 0.3s,
+                color 0.3s;
+
+}
+
+.cta-button:hover {
+
+    background: var(--green);
+
+    color: var(--white);
+
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+
+    background: var(--dark-green);
+
+    color: var(--white);
+
+    padding: 60px 10% 25px;
+
+}
+
+.footer-content {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr;
+
+    gap: 40px;
+
+}
+
+.footer-logo {
+
+    display: inline-block;
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+.footer-brand p {
+
+    color: #C6D0C4;
+
+    font-size: 14px;
+
+}
+
+.footer-links {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.footer-links h3 {
+
+    font-size: 17px;
+
+    margin-bottom: 5px;
+
+}
+
+.footer-links a {
+
+    color: #D9E1D7;
+
+    font-size: 14px;
+
+}
+
+.footer-links a:hover {
+
+    color: var(--pistachio);
+
+    text-decoration: underline;
+
+}
+
+.copyright {
+
+    text-align: center;
+
+    border-top: 1px solid #ffffff25;
+
+    padding-top: 20px;
+
+    margin-top: 40px;
+
+    color: #B7C2B5;
+
+    font-size: 12px;
+
+}
+
+
+/* =================================
+   POPUP FUNCTIONALITY
+================================= */
+
+.popup {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(25, 40, 30, 0.70);
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    scroll-margin-top: 0;
+
+}
+
+
+/* This opens the popup when its link is clicked */
+
+.popup:target {
+
+    display: flex;
+
+}
+
+
+/* =================================
+   POPUP CONTENT
+================================= */
+
+.popup-content {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 580px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: var(--cream);
+
+    color: var(--text);
+
+    padding: 45px;
+
+    border-radius: 28px;
+
+    box-shadow: 0 20px 60px #00000035;
+
+    animation: popupOpen 0.3s ease;
+
+}
+
+@keyframes popupOpen {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.popup-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 55px;
+
+    height: 55px;
+
+    margin-bottom: 18px;
+
+    border-radius: 50%;
+
+    background: var(--sage);
+
+    color: var(--green);
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+.popup-content h2 {
+
+    font-family: 'Playfair Display', Georgia, serif;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    margin: 12px 0 18px;
+
+}
+
+.popup-content h3 {
+
+    font-size: 19px;
+
+    margin: 22px 0 10px;
+
+}
+
+.popup-content p {
+
+    color: var(--muted);
+
+    margin-bottom: 15px;
+
+}
+
+.popup-content ul {
+
+    padding-left: 22px;
+
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+}
+
+.popup-content li {
+
+    margin-bottom: 8px;
+
+}
+
+.popup-note {
+
+    font-size: 13px;
+
+    font-style: italic;
+
+}
+
+
+/* =================================
+   CLOSE BUTTON
+================================= */
+
+.close {
+
+    position: absolute;
+
+    top: 12px;
+
+    right: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+
+    color: var(--green);
+
+    font-size: 32px;
+
+    line-height: 1;
+
+    transition: background 0.3s;
+
+}
+
+.close:hover {
+
+    background: var(--sage);
+
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+
+        padding: 65px 6%;
+
+        gap: 30px;
+
+    }
+
+    .course-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .about {
+
+        padding: 70px 6%;
+
+        gap: 30px;
+
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+    html {
+
+        scroll-padding-top: 145px;
+
+    }
+
+    section[id],
+    footer[id] {
+
+        scroll-margin-top: 145px;
+
+    }
+
+    .popup {
+
+        scroll-margin-top: 0;
+
+    }
+
+    .navbar {
+
+        flex-wrap: wrap;
+
+        justify-content: space-between;
+
+        gap: 12px;
+
+        padding: 12px 5%;
+
+    }
+
+    .logo {
+
+        font-size: 23px;
+
+    }
+
+    .nav-button {
+
+        padding: 8px 15px;
+
+        font-size: 12px;
+
+    }
+
+    .nav-links {
+
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        gap: 22px;
+
+    }
+
+    .nav-links a {
+
+        font-size: 13px;
+
+    }
+
+    .hero {
+
+        flex-direction: column;
+
+        padding: 55px 6%;
+
+        gap: 35px;
+
+    }
+
+    .hero-content {
+
+        width: 100%;
+
+    }
+
+    .hero h1 {
+
+        font-size: 43px;
+
+    }
+
+    .hero-visual {
+
+        width: 100%;
+
+        min-height: 330px;
+
+    }
+
+    .courses {
+
+        padding: 65px 6%;
+
+    }
+
+    .course-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .about {
+
+        flex-direction: column;
+
+        padding: 65px 6%;
+
+    }
+
+    .about-decoration {
+
+        width: 100%;
+
+        min-height: 280px;
+
+    }
+
+    .cta {
+
+        padding: 60px 6%;
+
+    }
+
+    footer {
+
+        padding: 50px 6% 25px;
+
+    }
+
+    .footer-content {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+    .popup-content {
+
+        padding: 35px 25px;
+
+    }
+
+    .popup-content h2 {
+
+        font-size: 30px;
+
+    }
+
+}
+
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 350px) {
+
+    .nav-links {
+
+        gap: 12px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 36px;
+
+    }
+
+    .floating-card {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    * {
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
